@@ -1,13 +1,13 @@
 # Capítulo 3
 
 ## Resumen
-(aquí lo hará Dani o quien toque)
+(Resumen del capítulo, Dani)
 
 ## Glosario
 (aquí lo hará Diego)
 
 ## Diagrama conceptual
-(AQUÍ VA TU PARTE 👇)
+(AQUÍ YO)
 
 ## Preguntas
 (aquí van las preguntas)
