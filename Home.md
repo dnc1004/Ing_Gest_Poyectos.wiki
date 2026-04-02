@@ -7,7 +7,6 @@
 - Samuel Vicario Arroyo sva1006
 
 ## Repositorios
-GitHub: (pon aquí el enlace de vuestro repo)
 JIRA: (https://dnc1004.atlassian.net/jira/software/projects/SCRUM/boards/1)
 
 ## Descripción
