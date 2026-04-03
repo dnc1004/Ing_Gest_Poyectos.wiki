@@ -13,7 +13,10 @@ En conjunto, el ciclo Scrum proporciona una estructura que ayuda a gestionar pro
 (aquí lo hará Diego)
 
 ## Diagrama conceptual
-(AQUÍ YO)
+Diagrama correspondiente al Capitulo 3 de Scrum Master
+
+<img width="1330" height="747" alt="image" src="https://github.com/user-attachments/assets/2a3498f0-081f-4a83-b5c1-33cc3289070f" />
+
 
 ## Preguntas
 (aquí van las preguntas)
