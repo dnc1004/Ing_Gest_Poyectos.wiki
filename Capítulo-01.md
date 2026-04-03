@@ -13,7 +13,9 @@ Por último, se presenta Scrum como uno de los marcos de trabajo que aplica esto
 De 8 a 15 términos
 
 ## Diagrama conceptual
-Utilizar alguna herramienta que te permita definir algún gráfico con diseño conceptual draw.io, umlet. Sube la imagen al repositorio y enlázala e la wiki
+Diagrama conceptual sobre el primer capítulo del libro Scrum Master
+<img width="1324" height="747" alt="image" src="https://github.com/user-attachments/assets/107aff2f-cad0-4e16-ae6e-8f4199998d4a" />
+
 
 ## Preguntas
 Añadir de 1 a 5 preguntas. Se debe añadir la respuesta
