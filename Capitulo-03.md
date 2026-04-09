@@ -52,7 +52,17 @@ Diagrama correspondiente al Capitulo 3 de Scrum Master
 
 
 ## Preguntas
-(aquí van las preguntas)
+1. ¿Qué es un sprint en Scrum?
+
+Un sprint es un periodo de tiempo corto en el que el equipo desarrolla una parte del producto que debe quedar terminada y lista para usarse.
+
+2. ¿Por qué Scrum trabaja en iteraciones cortas?
+
+Porque permiten detectar errores antes, adaptarse a cambios y mejorar progresivamente el producto, aportando valor al cliente desde las primeras fases.
+
+3. ¿Qué elementos organizan el trabajo en Scrum?
+
+El trabajo se organiza mediante roles, artefactos y eventos, que permiten coordinar al equipo, gestionar el proyecto y evaluar el progreso para mejorar continuamente.
 
 ## Enlaces de interés
 - enlace 1
