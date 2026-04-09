@@ -1,5 +1,13 @@
 ## Resumen
 
+El capítulo 2 explica el origen de Scrum y cómo este marco de trabajo se desarrolla dentro del contexto de la gestión ágil. Scrum surge como respuesta a las limitaciones de los modelos tradicionales de desarrollo secuencial, en los que cada fase del proyecto se realiza de manera rígida y en orden, dificultando la adaptación a cambios o imprevistos. En entornos complejos, donde los requisitos evolucionan constantemente, este enfoque puede generar productos poco ajustados a las necesidades reales del cliente.
+
+Frente a ello, la gestión evolutiva propone trabajar de forma iterativa, desarrollando el producto en pequeñas partes que permiten aprender y mejorar progresivamente. Este enfoque se inspira en modelos de trabajo concurrente, donde diferentes tareas pueden desarrollarse de forma paralela y coordinada, favoreciendo la colaboración entre los miembros del equipo y una mayor capacidad de adaptación.
+
+Scrum se basa en esta idea de evolución continua del producto, poniendo énfasis en la comunicación entre las personas, la transparencia en el proceso y la mejora constante. El objetivo no es seguir un plan rígido, sino maximizar el valor que se entrega al cliente en cada iteración. Para ello, se promueve un entorno en el que el equipo participa activamente en la toma de decisiones y se responsabiliza del resultado final.
+
+El capítulo también destaca la importancia de diferenciar entre prácticas concretas de trabajo y los principios y valores que las sustentan. Comprender estos fundamentos permite aplicar Scrum de forma más flexible y adaptarlo a las características de cada proyecto, evitando utilizar el método de forma mecánica o rígida.
+
 ## Glosario
 
 Scrum
