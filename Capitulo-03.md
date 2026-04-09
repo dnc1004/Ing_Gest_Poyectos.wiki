@@ -65,5 +65,6 @@ Porque permiten detectar errores antes, adaptarse a cambios y mejorar progresiva
 El trabajo se organiza mediante roles, artefactos y eventos, que permiten coordinar al equipo, gestionar el proyecto y evaluar el progreso para mejorar continuamente.
 
 ## Enlaces de interés
-- enlace 1
-- enlace 2
+- [Daily Scrum](https://www.atlassian.com/agile/scrum/standups)
+- [Sprint Review](https://www.scrum.org/resources/what-is-a-sprint-review)
+- [Sprint Retrospective](https://www.atlassian.com/team-playbook/plays/retrospective)
