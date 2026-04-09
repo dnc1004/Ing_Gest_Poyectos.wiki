@@ -10,8 +10,41 @@ El capítulo también introduce el Manifiesto Ágil, que establece valores funda
 Por último, se presenta Scrum como uno de los marcos de trabajo que aplica estos principios ágiles en la práctica. Scrum organiza el trabajo en ciclos cortos y fomenta la mejora continua, lo que permite gestionar proyectos complejos de manera más flexible y eficaz.
 
 ## Glosario
-De 8 a 15 términos
+Agilidad (Agile)
+Enfoque de gestión basado en la adaptación al cambio, la mejora continua y la entrega frecuente de valor al cliente.
 
+Gestión predictiva
+Modelo tradicional de gestión de proyectos basado en planificación previa detallada, control de costes y cumplimiento de plazos.
+
+Gestión evolutiva
+Modelo que permite desarrollar el producto de forma progresiva, adaptándose a cambios durante el proyecto.
+
+Manifiesto Ágil
+Documento que recoge los valores fundamentales del desarrollo ágil y que sirve de base a metodologías como Scrum.
+
+Valores ágiles
+Principios que priorizan a las personas, la colaboración con el cliente, el producto funcional y la adaptación al cambio.
+
+Principios ágiles
+Conjunto de 12 ideas que desarrollan los valores del Manifiesto Ágil y orientan la forma de trabajar en entornos ágiles.
+
+Desarrollo incremental
+Forma de crear un producto por partes funcionales que se entregan progresivamente.
+
+Desarrollo iterativo
+Proceso basado en repetir ciclos de trabajo donde cada iteración mejora el resultado anterior.
+
+Ingeniería secuencial (modelo en cascada)
+Modelo de trabajo donde cada fase del proyecto se realiza de forma ordenada, una después de otra.
+
+Conocimiento explícito
+Conocimiento que puede documentarse y transmitirse mediante procesos, normas o instrucciones.
+
+Conocimiento tácito
+Conocimiento basado en la experiencia, habilidades y creatividad de las personas.
+
+Scrum
+Marco de trabajo ágil basado en equipos autoorganizados, desarrollo incremental y mejora continua.
 ## Diagrama conceptual
 Diagrama conceptual sobre el primer capítulo del libro Scrum Master
 <img width="1324" height="747" alt="image" src="https://github.com/user-attachments/assets/107aff2f-cad0-4e16-ae6e-8f4199998d4a" />
