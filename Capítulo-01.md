@@ -5,7 +5,7 @@ El primer capítulo introduce el concepto de gestión ágil y explica por qué s
 
 La agilidad surge como respuesta a esta necesidad de adaptación continua. En lugar de intentar definir todo desde el principio, propone avanzar mediante iteraciones cortas que permiten mejorar progresivamente el producto. Este enfoque pone el foco en la colaboración entre los miembros del equipo y en la capacidad de reaccionar ante cambios, con el objetivo de aportar valor real al cliente desde las primeras fases del proyecto.
 
-El capítulo también introduce el Manifiesto Ágil, que establece valores fundamentales, como la importancia de las personas y sus interacciones, el desarrollo de productos funcionales, la colaboración con el cliente y la capacidad de adaptarse a nuevas circunstancias. Estos principios representan un cambio de mentalidad respecto a los modelos tradicionales, donde predominan los procesos rígidos y la documentación extensa.
+El capítulo, también introduce el Manifiesto Ágil, que establece valores fundamentales, como la importancia de las personas y sus interacciones, el desarrollo de productos funcionales, la colaboración con el cliente y la capacidad de adaptarse a nuevas circunstancias. Estos principios representan un cambio de mentalidad respecto a los modelos tradicionales, donde predominan los procesos rígidos y la documentación extensa.
 
 Por último, se presenta Scrum como uno de los marcos de trabajo que aplica estos principios ágiles en la práctica. Scrum organiza el trabajo en ciclos cortos y fomenta la mejora continua, lo que permite gestionar proyectos complejos de manera más flexible y eficaz.
 
