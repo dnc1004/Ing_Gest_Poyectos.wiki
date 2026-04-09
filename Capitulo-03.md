@@ -54,7 +54,7 @@ Diagrama correspondiente al Capitulo 3 de Scrum Master
 ## Preguntas
 1. ¿Qué es un sprint en Scrum?
 
-Un sprint es un periodo de tiempo corto en el que el equipo desarrolla una parte del producto que debe quedar terminada y lista para usarse.
+Un sprint, es un periodo de tiempo corto en el que el equipo desarrolla una parte del producto que debe quedar terminada y lista para usarse.
 
 2. ¿Por qué Scrum trabaja en iteraciones cortas?
 
