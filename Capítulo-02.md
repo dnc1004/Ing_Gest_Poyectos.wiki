@@ -65,6 +65,9 @@ Colaboración
 Trabajo conjunto y comunicación constante entre los miembros del equipo para lograr el objetivo común.
 
 ## Diagrama conceptual
+Diagrama correspondiente al Capitulo 02
+
+<img width="1329" height="743" alt="image" src="https://github.com/user-attachments/assets/3866203e-11cd-43d0-829c-ca2c35a1aaff" />
 
 ## Preguntas
 1. ¿Por qué Scrum se considera un modelo evolutivo?
