@@ -65,4 +65,6 @@ La gestión predictiva intenta planificar todo desde el inicio y seguir el plan 
 El Manifiesto Ágil valora más la colaboración entre personas, el desarrollo de productos funcionales, la relación directa con el cliente y la capacidad de adaptarse al cambio, frente a procesos rígidos, documentación excesiva o planificación estricta.
 
 ## Enlaces de interés
-Añadir enlaces relacionados
+- [Qué es Scrum - Atlassian](https://www.atlassian.com/es/agile/scrum)
+- [Scrum Guide oficial](https://scrumguides.org/)
+- [Introducción a metodologías ágiles](https://www.agilealliance.org/agile101/)
