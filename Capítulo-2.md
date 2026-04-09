@@ -2,25 +2,59 @@
 
 ## Glosario
 
-Historia de usuario: descripción breve de una funcionalidad desde el punto de vista del usuario.
+Scrum
+Marco de trabajo ágil basado en iteraciones cortas (sprints) que permite desarrollar productos de forma incremental y adaptarse a los cambios.
 
-Product Backlog: lista de todas las tareas o requisitos del proyecto.
+Sprint
+Periodo de tiempo fijo (normalmente 1–4 semanas) en el que el equipo desarrolla una parte funcional del producto.
 
-Sprint Backlog: conjunto de tareas que el equipo realizará en un sprint.
+Incremento
+Resultado del sprint. Parte del producto terminada, funcional y lista para ser utilizada o entregada.
 
-Planificación del sprint: reunión donde el equipo decide qué tareas hará.
+Equipo Scrum
+Grupo de trabajo responsable de desarrollar el producto. Está formado por Product Owner, Desarrolladores y Scrum Master.
 
-Incremento de producto: resultado funcional que se obtiene al terminar el sprint.
+Product Owner (Propietario del producto)
+Persona responsable de maximizar el valor del producto y gestionar la lista de requisitos priorizados.
 
-Equipo Scrum: grupo formado por Product Owner, Scrum Master y desarrolladores.
+Desarrolladores
+Profesionales que construyen el producto durante cada sprint. Son un equipo multidisciplinar y autogestionado.
 
-Objetivo del sprint: meta que se quiere conseguir al final del sprint.
+Scrum Master
+Responsable de que el equipo comprenda y aplique correctamente Scrum. Facilita el proceso y elimina impedimentos.
 
-Priorización: ordenar las tareas según su importancia.
+Product Backlog (Pila del producto)
+Lista priorizada de funcionalidades, mejoras o requisitos del producto, normalmente expresados como historias de usuario.
 
-Entrega incremental: forma de desarrollar el proyecto poco a poco.
+Sprint Backlog (Pila del sprint)
+Lista de tareas o historias seleccionadas del product backlog que se desarrollarán en el sprint actual.
 
-Valor del producto: utilidad que aporta el producto al usuario.
+Historia de usuario
+Descripción breve de una funcionalidad desde el punto de vista del usuario final.
+
+Tarea
+Unidad de trabajo más pequeña necesaria para completar una historia de usuario.
+
+Épica (Epic)
+Historia de usuario demasiado grande que necesita dividirse en partes más pequeñas.
+
+Timeboxing
+Técnica que consiste en limitar el tiempo disponible para realizar una tarea o actividad.
+
+Burn down chart
+Gráfico que muestra el trabajo pendiente durante el sprint.
+
+Definition of Done (DoD)
+Criterios que determinan cuándo una tarea o funcionalidad se considera terminada.
+
+Definition of Ready (DoR)
+Condiciones que debe cumplir una historia de usuario para poder incluirse en un sprint.
+
+Autogestión
+Capacidad del equipo para organizar su trabajo sin depender de un jefe externo.
+
+Colaboración
+Trabajo conjunto y comunicación constante entre los miembros del equipo para lograr el objetivo común.
 
 ## Diagrama conceptual
 
