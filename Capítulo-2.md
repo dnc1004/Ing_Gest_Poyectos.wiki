@@ -80,3 +80,6 @@ En los modelos secuenciales cada fase se realiza una después de otra, lo que di
 Porque Scrum no es un conjunto rígido de reglas, sino una forma de trabajar basada en valores como la colaboración, la adaptación y la mejora continua, que deben aplicarse según las características del proyecto.
 
 ## Enlaces de interés
+- [Product Backlog](https://www.atlassian.com/agile/project-management/backlogs)
+- [Sprint Planning](https://www.atlassian.com/agile/scrum/sprint-planning)
+- [JIRA Software](https://www.atlassian.com/software/jira)
