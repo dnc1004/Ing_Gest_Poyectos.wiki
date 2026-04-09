@@ -67,5 +67,16 @@ Trabajo conjunto y comunicación constante entre los miembros del equipo para lo
 ## Diagrama conceptual
 
 ## Preguntas
+1. ¿Por qué Scrum se considera un modelo evolutivo?
+
+Porque el producto se desarrolla de forma progresiva mediante iteraciones, permitiendo introducir mejoras continuas y adaptarse a los cambios durante el proyecto.
+
+2. ¿Qué problema presentan los modelos de desarrollo secuencial?
+
+En los modelos secuenciales cada fase se realiza una después de otra, lo que dificulta introducir cambios y puede provocar que el producto final no se adapte a las necesidades reales del cliente.
+
+3. ¿Por qué es importante entender los principios de Scrum y no solo sus prácticas?
+
+Porque Scrum no es un conjunto rígido de reglas, sino una forma de trabajar basada en valores como la colaboración, la adaptación y la mejora continua, que deben aplicarse según las características del proyecto.
 
 ## Enlaces de interés
