@@ -41,7 +41,7 @@ Historia de usuario
 Descripción breve de una funcionalidad desde el punto de vista del usuario final.
 
 Tarea
-Unidad de trabajo más pequeña necesaria para completar una historia de usuario.
+Unidad de trabajo más pequeña la cual es necesaria para completar una historia de usuario.
 
 Épica (Epic)
 Historia de usuario demasiado grande que necesita dividirse en partes más pequeñas.
