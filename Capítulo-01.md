@@ -51,7 +51,18 @@ Diagrama conceptual sobre el primer capítulo del libro Scrum Master
 
 
 ## Preguntas
-Añadir de 1 a 5 preguntas. Se debe añadir la respuesta
+
+1. ¿Por qué surge la gestión ágil?
+
+La gestión ágil surge porque los modelos tradicionales no funcionan bien en entornos cambiantes, donde los requisitos evolucionan constantemente y no se puede definir todo el proyecto desde el principio. La agilidad permite adaptarse a los cambios y mejorar el producto de forma continua.
+
+2. ¿Qué diferencia principal existe entre la gestión predictiva y la gestión ágil?
+
+La gestión predictiva intenta planificar todo desde el inicio y seguir el plan sin cambios, mientras que la gestión ágil acepta la incertidumbre y permite modificar el producto durante su desarrollo para ajustarse mejor a las necesidades reales del cliente.
+
+3. ¿Qué valores defiende el Manifiesto Ágil?
+
+El Manifiesto Ágil valora más la colaboración entre personas, el desarrollo de productos funcionales, la relación directa con el cliente y la capacidad de adaptarse al cambio, frente a procesos rígidos, documentación excesiva o planificación estricta.
 
 ## Enlaces de interés
 Añadir enlaces relacionados
